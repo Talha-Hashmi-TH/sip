@@ -1,0 +1,6 @@
+{
+  "name": "SIP & Investment Calculator",
+  "description": "Comprehensive investment planner, retirement calculator, goal tracker, and tax-saving portfolio analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
